@@ -1,0 +1,19 @@
+http://127.0.0.1:8000/requests — all unified service requests
+
+  
+http://127.0.0.1:8000/requests/A101 — single request by ID
+
+  
+http://127.0.0.1:8000/duplicates — detected duplicate records
+
+  
+http://127.0.0.1:8000/summary — overall summary metrics
+
+  
+http://127.0.0.1:8000/summary?source_crm=CRM1 — CRM1-specific summary
+
+  
+http://127.0.0.1:8000/imports — import history
+
+  
+http://127.0.0.1:8000/health — health check

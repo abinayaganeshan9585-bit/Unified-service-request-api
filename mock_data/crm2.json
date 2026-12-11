@@ -1,0 +1,140 @@
+[
+  {
+    "case_no": "B201",
+    "client": "Arun",
+    "email_address": "arun@gmail.com",
+    "description": "Network problem",
+    "case_status": "Open",
+    "severity": "High",
+    "department": "IT Support"
+  },
+  {
+    "case_no": "B202",
+    "client": "Lakshmi Narayanan",
+    "email_address": "lakshmi.n@gmail.com",
+    "description": "Cannot access shared billing reports folder",
+    "case_status": "Open",
+    "severity": "Medium"
+  },
+  {
+    "case_no": "B203",
+    "client": "Karan Malhotra",
+    "email_address": "Karan.Malhotra@Corp.com",
+    "description": "Refund not credited after cancelled subscription",
+    "case_status": "Pending",
+    "department": "Finance"
+  },
+  {
+    "case_no": "B204",
+    "client": "Swati Gupta",
+    "email_address": "swati.gupta@edu.org",
+    "description": "Software installer fails with permission error",
+    "case_status": "Closed"
+  },
+  {
+    "case_no": "B205",
+    "client": "Priya Nair",
+    "email_address": "PRIYA.NAIR@OUTLOOK.COM",
+    "description": "VPN connection drops every hour!",
+    "case_status": "Open",
+    "severity": "High"
+  },
+  {
+    "case_no": "B206",
+    "client": "Harish Patel",
+    "email_address": "harish.patel@logistics.in",
+    "description": "Warehouse barcode scanner keyboard input lag",
+    "case_status": "In Progress",
+    "department": "Hardware"
+  },
+  {
+    "case_no": "B207",
+    "client": "Nandini Reddy",
+    "email_address": "nandini.reddy@gmail.com",
+    "description": "SSO authentication loop on Chrome browser",
+    "case_status": "Open"
+  },
+  {
+    "case_no": "B208",
+    "client": "Manish Tiwari",
+    "email_address": "manish.tiwari@retail.co",
+    "description": "Phishing email reported in customer support inbox",
+    "case_status": "Closed",
+    "severity": "Critical"
+  },
+  {
+    "case_no": "B209",
+    "client": "  Vikram Rao ",
+    "email_address": "vikram.rao@company.org",
+    "description": "  Double charge on   monthly invoice  ",
+    "case_status": "Pending"
+  },
+  {
+    "case_no": "B210",
+    "client": "Kavya Krishnan",
+    "email_address": "kavya.krishnan@studio.io",
+    "description": "Cloud sync error when saving large design assets",
+    "case_status": "Open",
+    "department": "Engineering"
+  },
+  {
+    "case_no": "B211",
+    "client": "Siddharth Jain",
+    "email_address": "siddharth.j@gmail.com",
+    "description": "Internet bandwidth throttled on guest Wi-Fi",
+    "case_status": "Resolved"
+  },
+  {
+    "case_no": "B212",
+    "client": "Meera Krishnan",
+    "email_address": "meera.k@yahoo.com",
+    "description": "Need replacement headset for support desk",
+    "case_status": "Open"
+  },
+  {
+    "case_no": "B213",
+    "client": "Meera Krishnan",
+    "email_address": "meera.k@yahoo.com",
+    "description": "Unable to reset account password",
+    "case_status": "Pending",
+    "severity": "Medium"
+  },
+  {
+    "case_no": "B214",
+    "client": "Arun",
+    "email_address": "arun@gmail.com",
+    "description": "Export dashboard to PDF crashes",
+    "case_status": "Open",
+    "department": "Product"
+  },
+  {
+    "case_no": "B215",
+    "client": "Tarun Bansal",
+    "email_address": "tarun.bansal@startup.ai",
+    "description": "API query latency spike during morning peak",
+    "case_status": "Pending"
+  },
+  {
+    "case_no": "B216",
+    "client": "Karthik Subramanian",
+    "email_address": "karthik.work@gmail.com",
+    "description": "Laptop battery drains within 30 minutes",
+    "case_status": "Open",
+    "severity": "Medium"
+  },
+  {
+    "case_no": "B217",
+    "client": "Ritu Agarwal",
+    "email_address": "ritu.agarwal@gmail.com",
+    "description": "Requesting SLA documentation for enterprise plan",
+    "case_status": "Closed"
+  },
+  {
+    "case_no": "B218",
+    "client": "Bad Status Client",
+    "email_address": "bad.status@example.com",
+    "description": "Testing invalid status rejection",
+    "case_status": "EscalatedXYZ"
+  }
+]
+

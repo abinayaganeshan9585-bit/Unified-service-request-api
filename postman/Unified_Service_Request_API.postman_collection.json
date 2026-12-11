@@ -1,0 +1,208 @@
+{
+  "info": {
+    "name": "Unified Service Request API",
+    "description": "Postman collection for testing the Unified Service Request API integrating two mock CRM systems.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Import Both CRMs",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/crm/import",
+          "host": ["{{baseUrl}}"],
+          "path": ["crm", "import"]
+        }
+      }
+    },
+    {
+      "name": "Import CRM1 Mock Dataset",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/crm/import/CRM1",
+          "host": ["{{baseUrl}}"],
+          "path": ["crm", "import", "CRM1"]
+        }
+      }
+    },
+    {
+      "name": "Import CRM2 Mock Dataset",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/crm/import/CRM2",
+          "host": ["{{baseUrl}}"],
+          "path": ["crm", "import", "CRM2"]
+        }
+      }
+    },
+    {
+      "name": "Import Custom CRM1 JSON Payload",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"ticket_id\": \"A999\",\n    \"customer_name\": \"Test Customer\",\n    \"email\": \"test.customer@example.com\",\n    \"issue\": \"Network problem\",\n    \"status\": \"Open\"\n  }\n]"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/crm/import/CRM1",
+          "host": ["{{baseUrl}}"],
+          "path": ["crm", "import", "CRM1"]
+        }
+      }
+    },
+    {
+      "name": "Get All Service Requests (Paginated)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/requests?page=1&page_size=20&sort_by=id&sort_order=asc",
+          "host": ["{{baseUrl}}"],
+          "path": ["requests"],
+          "query": [
+            { "key": "page", "value": "1" },
+            { "key": "page_size", "value": "20" },
+            { "key": "sort_by", "value": "id" },
+            { "key": "sort_order", "value": "asc" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Filtered Service Requests (CRM1 Open)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/requests?source_crm=CRM1&status=Open",
+          "host": ["{{baseUrl}}"],
+          "path": ["requests"],
+          "query": [
+            { "key": "source_crm", "value": "CRM1" },
+            { "key": "status", "value": "Open" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Individual Service Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/requests/A101",
+          "host": ["{{baseUrl}}"],
+          "path": ["requests", "A101"]
+        }
+      }
+    },
+    {
+      "name": "Update Service Request Status",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Closed\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/requests/A101",
+          "host": ["{{baseUrl}}"],
+          "path": ["requests", "A101"]
+        }
+      }
+    },
+    {
+      "name": "Get Detected Duplicates",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/duplicates?page=1&page_size=20",
+          "host": ["{{baseUrl}}"],
+          "path": ["duplicates"],
+          "query": [
+            { "key": "page", "value": "1" },
+            { "key": "page_size", "value": "20" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Overall Summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/summary",
+          "host": ["{{baseUrl}}"],
+          "path": ["summary"]
+        }
+      }
+    },
+    {
+      "name": "Get CRM1 Summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/summary?source_crm=CRM1",
+          "host": ["{{baseUrl}}"],
+          "path": ["summary"],
+          "query": [
+            { "key": "source_crm", "value": "CRM1" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Import History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/imports",
+          "host": ["{{baseUrl}}"],
+          "path": ["imports"]
+        }
+      }
+    }
+  ]
+}
+

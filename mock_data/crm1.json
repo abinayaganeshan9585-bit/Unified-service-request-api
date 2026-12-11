@@ -1,0 +1,142 @@
+[
+  {
+    "ticket_id": "A101",
+    "customer_name": "Arun",
+    "email": "arun@gmail.com",
+    "issue": "Network problem",
+    "status": "Open",
+    "priority": "High",
+    "channel": "Email"
+  },
+  {
+    "ticket_id": "A102",
+    "customer_name": "Priya Nair",
+    "email": "priya.nair@outlook.com",
+    "issue": "VPN connection drops every hour",
+    "status": "open",
+    "priority": "High"
+  },
+  {
+    "ticket_id": "A103",
+    "customer_name": "Rahul Verma",
+    "email": "Rahul.Verma@Gmail.com",
+    "issue": "Application crashes when uploading CSV files",
+    "status": "Pending",
+    "channel": "Web Portal"
+  },
+  {
+    "ticket_id": "A104",
+    "customer_name": "Vikram Rao",
+    "email": "vikram.rao@company.org",
+    "issue": "Double charge on monthly invoice",
+    "status": "Open",
+    "priority": "Critical"
+  },
+  {
+    "ticket_id": "A105",
+    "customer_name": "Sneha Iyer",
+    "email": "sneha.iyer@gmail.com",
+    "issue": "Office printer not responding on Wi-Fi",
+    "status": "Closed",
+    "priority": "Low"
+  },
+  {
+    "ticket_id": "A106",
+    "customer_name": "Meera Krishnan",
+    "email": "meera.k@yahoo.com",
+    "issue": "Unable to reset account password",
+    "status": "  pending  "
+  },
+  {
+    "ticket_id": "A107",
+    "customer_name": "Deepak Joshi",
+    "email": "deepak.joshi@techmail.io",
+    "issue": "Dashboard loading slow after recent update",
+    "status": "In Progress",
+    "priority": "Medium"
+  },
+  {
+    "ticket_id": "A108",
+    "customer_name": "Karthik Subramanian",
+    "email": "karthik.s@gmail.com",
+    "issue": "Laptop battery drains within 30 minutes",
+    "status": "Open",
+    "channel": "Phone"
+  },
+  {
+    "ticket_id": "A109",
+    "customer_name": "Ananya Das",
+    "email": "ananya.das@proton.me",
+    "issue": "Suspicious login alert from unrecognized device",
+    "status": "Open",
+    "priority": "Critical"
+  },
+  {
+    "ticket_id": "A110",
+    "customer_name": "Rohan Kulkarni",
+    "email": "rohan.k@enterprise.in",
+    "issue": "Requesting copy of annual tax receipt",
+    "status": "Resolved"
+  },
+  {
+    "ticket_id": "A111",
+    "customer_name": "Divya Menon",
+    "email": "divya.menon@gmail.com",
+    "issue": "Two-factor authentication code not arriving",
+    "status": "Pending",
+    "priority": "High"
+  },
+  {
+    "ticket_id": "A112",
+    "customer_name": "Arun",
+    "email": "arun@gmail.com",
+    "issue": "Monthly billing invoice shows wrong tax amount",
+    "status": "Pending",
+    "priority": "Medium"
+  },
+  {
+    "ticket_id": "A113",
+    "customer_name": "Neha Kapoor",
+    "email": "neha.kapoor@designhub.co",
+    "issue": "Monitor flickering when connected via USB-C dock",
+    "status": "Closed"
+  },
+  {
+    "ticket_id": "A114",
+    "customer_name": "Suresh Babu",
+    "email": "suresh.babu@mail.com",
+    "issue": "Need onboarding guide for new team members",
+    "status": "Closed",
+    "channel": "Chat"
+  },
+  {
+    "ticket_id": "A115",
+    "customer_name": "  Priya   Nair ",
+    "email": "  PRIYA.NAIR@OUTLOOK.COM ",
+    "issue": "  VPN   connection drops every hour  ",
+    "status": "OPEN"
+  },
+  {
+    "ticket_id": "A116",
+    "customer_name": "Aditya Sharma",
+    "email": "aditya.sharma@cloudops.dev",
+    "issue": "DNS resolution timeout on staging environment",
+    "status": "Open",
+    "priority": "High"
+  },
+  {
+    "ticket_id": "A117",
+    "customer_name": "Pooja Bhat",
+    "email": "pooja.bhat@fintech.com",
+    "issue": "Mobile app freezes during invoice payment",
+    "status": "Pending"
+  },
+  {
+    "ticket_id": "A118",
+    "customer_name": "Invalid Record User",
+    "email": "",
+    "issue": "Missing customer email for validation test",
+    "status": "Open"
+  }
+]
+
